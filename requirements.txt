@@ -1,0 +1,1 @@
+# This project relies only on the Python standard library; no external packages required.
